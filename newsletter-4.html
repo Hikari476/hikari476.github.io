@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Newsletter #4 — Le moteur tourne ! | FUJ-E</title>
+  <meta name="description" content="Rentrée décisive : neuf nouveaux partenaires, naissance du pôle Simulation, aileron arrière, et premier fonctionnement du moteur Tesla.">
+  <meta name="theme-color" content="#222338">
+  <link rel="icon" href="assets/img/brand/logo-rond.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Exo+2:ital,wght@0,800;1,800;1,900&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/i18n-en.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="newsletters">
+<div id="site-header"></div>
+
+<main id="main" class="nl-page">
+  <section class="page-hero nl-hero" style="--bg-next: var(--black)">
+    <div class="ph-bg" data-parallax="0.2"><img src="assets/img/newsletters/nl4/img2.jpg" alt="" fetchpriority="high"></div>
+    <span class="nl-hero-num" aria-hidden="true">#4</span>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html" data-i18n="nav.home">Accueil</a><span aria-hidden="true">/</span><a href="newsletters.html" data-i18n="nav.newsletters">Newsletters</a><span aria-hidden="true">/</span><span>#4</span></nav>
+      <p class="kicker">Newsletter #4 · <span data-i18n="nl.4.date">Octobre 2026</span></p>
+      <h1 data-i18n="nl.4.title">Le moteur tourne !</h1>
+      <p class="lead" data-i18n="nl.4.summary">Rentrée décisive : neuf nouveaux partenaires, naissance du pôle Simulation, aileron arrière, et premier fonctionnement du moteur Tesla.</p>
+      <div class="team-filter nl-switch mt-2" role="group" aria-label="Éditions"><a class="chip" href="newsletter-1.html" aria-pressed="false">#1</a><a class="chip" href="newsletter-2.html" aria-pressed="false">#2</a><a class="chip" href="newsletter-3.html" aria-pressed="false">#3</a><a class="chip" href="newsletter-4.html" aria-pressed="true">#4</a></div>
+    </div>
+    <div data-ridge></div>
+  </section>
+
+  <section class="section section--black">
+    <canvas class="topo-canvas" data-topo data-seed="68" data-levels="9" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="container-narrow nl-intro" data-reveal><p class="lead" data-i18n="nlp.4.intro">À l'occasion de cette rentrée, nous avons le plaisir de vous partager les dernières actualités du projet, nos avancées techniques et les perspectives pour les mois à venir.</p></div>
+      <div class="stats frame-volt mt-3" style="grid-template-columns:repeat(3,1fr)" data-stagger=".1">
+<div class="stat" data-reveal><div class="v">9</div><div class="l" data-i18n="nlp.4.fig1">nouveaux partenaires</div></div>
+<div class="stat" data-reveal><div class="v">≈ 520 N</div><div class="l" data-i18n="nlp.4.fig2">d'appui simulé à 100 km/h</div></div>
+<div class="stat" data-reveal><div class="v">Avril 2027</div><div class="l" data-i18n="nlp.4.fig3">première participation au CFM</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--night carbon">
+    <div class="container">
+      <div class="section-head"><p class="kicker" data-i18n="nlp.4.pk">Ils nous rejoignent</p><h2 class="h-section" data-i18n="nlp.4.pt">Nos <span class="accent">nouveaux partenaires</span></h2></div>
+      <div class="nl-partners" data-stagger=".06">
+<article class="card glow-card nl-partner" data-reveal><div class="nl-partner-logo"><img src="assets/img/partners/brusa.png" alt="Brusa HyPower" loading="lazy" decoding="async"></div><div><h3>Brusa HyPower</h3><p data-i18n="nlp.4.p1">Électronique de puissance : chargeur et câbles.</p></div></article>
+<article class="card glow-card nl-partner" data-reveal><div class="nl-partner-logo"><img src="assets/img/partners/vero-electric.png" alt="Vero Electric" loading="lazy" decoding="async"></div><div><h3>Vero Electric</h3><p data-i18n="nlp.4.p2">BMS et suivi des batteries en temps réel.</p></div></article>
+<article class="card glow-card nl-partner" data-reveal><div class="nl-partner-logo"><span class="lt-text">Sanden</span></div><div><h3>Sanden</h3><p data-i18n="nlp.4.p3">Thermique automobile : notre compresseur.</p></div></article>
+<article class="card glow-card nl-partner" data-reveal><div class="nl-partner-logo"><img src="assets/img/partners/protecable.png" alt="Protecable" loading="lazy" decoding="async"></div><div><h3>Protecable</h3><p data-i18n="nlp.4.p4">Gaines de protection de câbles.</p></div></article>
+<article class="card glow-card nl-partner" data-reveal><div class="nl-partner-logo"><img src="assets/img/partners/bender.png" alt="Bender" loading="lazy" decoding="async"></div><div><h3>Bender</h3><p data-i18n="nlp.4.p5">Sécurité électrique et surveillance d'isolement.</p></div></article>
+<article class="card glow-card nl-partner" data-reveal><div class="nl-partner-logo"><img src="assets/img/partners/redox.png" alt="Redox" loading="lazy" decoding="async"></div><div><h3>Redox</h3><p data-i18n="nlp.4.p6">Durites silicone sur mesure.</p></div></article>
+<article class="card glow-card nl-partner" data-reveal><div class="nl-partner-logo"><img src="assets/img/partners/mg-one.png" alt="MG One" loading="lazy" decoding="async"></div><div><h3>MG One</h3><p data-i18n="nlp.4.p7">Fabricant français basé à Laval.</p></div></article>
+<article class="card glow-card nl-partner" data-reveal><div class="nl-partner-logo"><img src="assets/img/partners/bps-racing.png" alt="BPS Racing" loading="lazy" decoding="async"></div><div><h3>BPS Racing</h3><p data-i18n="nlp.4.p8">Extincteurs et durites de sport automobile.</p></div></article>
+<article class="card glow-card nl-partner" data-reveal><div class="nl-partner-logo"><img src="assets/img/partners/motec.svg" alt="MoTeC" loading="lazy" decoding="async"></div><div><h3>MoTeC</h3><p data-i18n="nlp.4.p9">Notre calculateur véhicule (VCU).</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--black">
+    <div class="container nl-stories">
+<article class="nl-story">
+  <figure class="img-frame" data-reveal="zoom"><img src="assets/img/newsletters/nl4/img1.jpg" alt="" loading="lazy" decoding="async"></figure>
+  <div data-reveal>
+    <p class="kicker" data-i18n="nlp.4.s1.k">Fin septembre 2026</p>
+    <h3 class="h-section" data-i18n="nlp.4.s1.t">Le moteur tourne !</h3>
+    <p class="lead" data-i18n="nlp.4.s1.p">Le moteur Tesla fourni par GPA a fonctionné pour la première fois sur notre banc d'essai, grâce au câblage du T-2C, le « cerveau » du moteur, relié à l'onduleur, à la pédale d'accélérateur et aux contacteurs. Prochaine étape : l'installer dans la voiture et monter les packs batterie.</p>
+  </div>
+</article><article class="nl-story nl-story--rev">
+  <figure class="img-frame" data-reveal="zoom"><img src="assets/img/newsletters/nl4/img4.jpg" alt="" loading="lazy" decoding="async"></figure>
+  <div data-reveal>
+    <p class="kicker" data-i18n="nlp.4.s2.k">Rentrée 2026</p>
+    <h3 class="h-section" data-i18n="nlp.4.s2.t">Naissance du pôle Simulation</h3>
+    <p class="lead" data-i18n="nlp.4.s2.p">L'équipe se renouvelle et accueille un nouveau pôle chargé de modéliser entièrement la voiture. Objectifs : les premiers tours de roue entre décembre et janvier, puis notre première participation au Championnat de France de la Montagne en avril 2027.</p>
+  </div>
+</article>    </div>
+  </section>
+
+  <section class="section section--grad">
+    <div class="container">
+      <div class="section-head"><p class="kicker" data-i18n="nlp.4.ak">Sur la voiture</p><h2 class="h-section" data-i18n="nlp.4.at">Les avancées <span class="accent">pôle par pôle</span></h2></div>
+      <div class="grid-2" style="align-items:stretch" data-stagger=".06">
+<article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="battery"></div><h3 data-i18n="nlp.4.pole1.t">Haute tension</h3></div><p data-i18n="nlp.4.pole1.p">Caissons batteries, junction box et composants lancés en production. Deux packs démontés, modules testés, BMS Vero Electric programmé, réseau HT recréé sur banc.</p></article>
+<article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="chip"></div><h3 data-i18n="nlp.4.pole2.t">Basse tension</h3></div><p data-i18n="nlp.4.pole2.p">Schéma complet terminé (bus CAN, signaux), programmation sous MoTeC, IMD Bender pour la surveillance d'isolement, carte moteur reliée à l'onduleur Tesla.</p></article>
+<article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="chassis"></div><h3 data-i18n="nlp.4.pole3.t">Châssis</h3></div><p data-i18n="nlp.4.pole3.p">Le moteur a pris place dans le châssis. Supports thermiques, basse tension et caissons batteries conçus, fabrication avec Conorm, étude de résistance au couple.</p></article>
+<article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="wind"></div><h3 data-i18n="nlp.4.pole4.t">Carrosserie</h3></div><p data-i18n="nlp.4.pole4.p">Aileron arrière à deux éléments et mâts en col de cygne : environ quatre fois plus d'appui que sans aileron, pour seulement 40 N de traînée en plus. Prochaine étape : la lame avant.</p></article>
+<article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="thermo"></div><h3 data-i18n="nlp.4.pole5.t">Thermique</h3></div><p data-i18n="nlp.4.pole5.p">Plaques froides modélisées, premières CFD, composants validés. Avec BPS Racing et Redox : refroidissement de l'huile moteur, durites batteries et protection incendie FIA.</p></article>
+<article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="sim"></div><h3 data-i18n="nlp.4.pole6.t">Simulation</h3></div><p data-i18n="nlp.4.pole6.p">Nouveau pôle : modélisation complète du véhicule pour tester numériquement avant les essais réels.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section section--night carbon">
+    <div class="container">
+      <div class="section-head"><p class="kicker" data-i18n="nlp.4.qk">Côté stand</p><h2 class="h-section" data-i18n="nlp.4.qt">Ils racontent <span class="accent">l'aventure</span></h2></div>
+      <div class="grid-2" style="align-items:stretch"><figure class="card quote-card" data-reveal><blockquote data-i18n="nlp.4.q1">C'est singulier, et je trouve que cela a beaucoup de sens pour de futurs ingénieurs comme nous d'essayer des choses qui n'ont encore jamais été faites.</blockquote><cite data-i18n="nlp.4.q1.c">Fany · pôle Châssis</cite></figure>
+<figure class="card quote-card" data-reveal><blockquote data-i18n="nlp.4.q2">Notre principal défi actuel concerne la fabrication des plaques froides : nous recherchons activement des partenaires pour l'usinage et les soudures.</blockquote><cite data-i18n="nlp.4.q2.c">Léo-Paul · responsable du pôle Thermique</cite></figure></div>
+    </div>
+  </section>
+  <section class="section section--black">
+    <div class="container">
+      <div class="section-head"><p class="kicker" data-i18n="nlp.4.gk">En images</p><h2 class="h-section" data-i18n="nlp.4.gt">Retour en <span class="accent">photos</span></h2></div>
+      <div class="gallery nl-gallery" data-gallery>
+<button type="button" data-g="assets/img/newsletters/nl4/img3.jpg" data-reveal><img src="assets/img/newsletters/nl4/img3.jpg" alt="Le moteur installé dans le châssis" data-i18n-attr="alt:nlp.4.g1" loading="lazy" decoding="async"></button>
+<button type="button" data-g="assets/img/newsletters/nl4/img1.jpg" data-reveal><img src="assets/img/newsletters/nl4/img1.jpg" alt="Le moteur sur banc d'essai" data-i18n-attr="alt:nlp.4.g2" loading="lazy" decoding="async"></button>
+<button type="button" data-g="assets/img/newsletters/nl4/img2.jpg" data-reveal><img src="assets/img/newsletters/nl4/img2.jpg" alt="La 207 Spider dans sa livrée bleue" data-i18n-attr="alt:nlp.4.g3" loading="lazy" decoding="async"></button>
+<button type="button" data-g="assets/img/newsletters/nl4/img4.jpg" data-reveal><img src="assets/img/newsletters/nl4/img4.jpg" alt="L'équipe FUJ-E" data-i18n-attr="alt:nlp.4.g4" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="doc-box">
+        <div><strong>Newsletter #4 · PDF</strong><p class="muted mb-0" data-i18n="ui.pdfOriginal">Retrouvez la newsletter dans sa mise en page d'origine.</p></div>
+        <div class="btn-row"><a class="btn btn-ghost btn-sm" href="assets/docs/newsletter-4.pdf" target="_blank" rel="noopener"><span data-i18n="ui.openPdf">Ouvrir le PDF</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-volt btn-sm" href="assets/docs/newsletter-4.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg><span data-i18n="ui.download">Télécharger le PDF</span></a></div>
+      </div>
+      <nav class="nl-pager" aria-label="Éditions"><a href="newsletter-3.html"><small>← <span data-i18n="ui.prevEdition">Édition précédente</span></small>#3 · <span data-i18n="nl.3.title">Une nouvelle livrée, un nouveau pôle</span></a></nav>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>

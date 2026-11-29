@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FUJ-E — L'électrique à l'assaut des sommets | Association ESTACA</title>
+  <meta name="description" content="FUJ-E, association étudiante de l'ESTACA : une Peugeot 207 Spider rétrofitée en 100 % électrique pour le Championnat de France de la Montagne.">
+  <meta name="theme-color" content="#222338">
+  <meta property="og:title" content="FUJ-E — L'électrique à l'assaut des sommets">
+  <meta property="og:description" content="100 % électrique, 100 % étudiant : le projet de l'ESTACA pour le Championnat de France de la Montagne.">
+  <meta property="og:image" content="assets/img/photos/voiture-nuit-34.jpg">
+  <link rel="icon" href="assets/img/brand/logo-rond.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Exo+2:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/photos/montagne-fuji.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/i18n-en.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+  <script src="assets/js/hero.js" defer></script>
+</head>
+<body data-page="home" data-title-key="title.home">
+<div id="site-header"></div>
+
+<main id="main">
+
+  <!-- ============================ HERO ============================ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" data-depth="0.25"><img src="assets/img/photos/montagne-fuji.jpg" alt="" fetchpriority="high"></div>
+    <canvas class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-flash" aria-hidden="true"></div>
+    <div class="hero-ridges" aria-hidden="true">
+      <svg viewBox="0 0 1440 300" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="frontFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1020"/><stop offset="1" stop-color="#000"/></linearGradient>
+        </defs>
+        <!-- chaîne lointaine, symétrique autour du sommet central -->
+        <path d="M0 300 L0 165 L160 118 L300 148 L470 78 L600 128 L720 52 L840 128 L970 78 L1140 148 L1280 118 L1440 165 L1440 300 Z" fill="#1d1e33" opacity=".75"/>
+        <!-- chaîne de premier plan -->
+        <path d="M0 300 L0 222 L180 162 L330 200 L520 122 L620 166 L720 96 L820 166 L920 122 L1110 200 L1260 162 L1440 222 L1440 300 Z" fill="url(#frontFill)"/>
+        <path d="M720 96 L692 126 L709 122 L720 136 L731 122 L748 126 Z" fill="#ffffff" opacity=".85"/>
+        <!-- arête lumineuse -->
+        <path d="M0 222 L180 162 L330 200 L520 122 L620 166 L720 96 L820 166 L920 122 L1110 200 L1260 162 L1440 222" fill="none" stroke="#407AE8" stroke-width="1.6" vector-effect="non-scaling-stroke" opacity=".85"/>
+        <!-- la route de la course de côte, jusqu'au sommet -->
+        <path class="hero-trail" opacity=".35" vector-effect="non-scaling-stroke" d="M720 300 C 640 286, 800 266, 720 246 S 652 212, 720 192 S 782 154, 720 136 S 708 112, 720 100"/>
+        <path class="hero-trail-head" pathLength="100" vector-effect="non-scaling-stroke" d="M720 300 C 640 286, 800 266, 720 246 S 652 212, 720 192 S 782 154, 720 136 S 708 112, 720 100"/>
+      </svg>
+    </div>    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <h1 id="hero-title" class="visually-hidden">FUJ-E</h1>
+      <div class="hero-logo"><img src="assets/img/brand/logo-fuje-blanc.png" alt="FUJ-E" width="720" height="280"></div>
+      <p class="hero-title-text" data-i18n="home.hero.title"><span>L'électrique à l'assaut</span> <span class="accent">des sommets</span></p>
+      <p class="hero-sub"><b data-i18n="home.hero.electric">100 % électrique</b><i>/</i><b data-i18n="home.hero.student">100 % étudiant</b></p>
+      <div class="btn-row">
+        <a class="btn btn-volt" href="projet.html"><span data-i18n="cta.discover">Découvrir notre projet</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="contact.html?sujet=rejoindre" data-i18n="cta.joinAdventure">Rejoindre l'aventure</a>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#manifeste" aria-label="Défiler vers le bas" data-i18n-attr="aria-label:home.hero.scroll"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg></a>
+  </section>
+
+  <!-- ========================= MANIFESTE ========================= -->
+  <section class="section section--black" id="manifeste">
+    <canvas class="topo-canvas" data-topo data-seed="3" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="section-head center">
+        <p class="kicker" data-reveal data-i18n="home.forces.kicker">Trois forces, une seule montée</p>
+        <h2 class="h-section" data-reveal data-delay=".1" data-i18n="home.forces.title">La montagne. <span class="accent">L'énergie.</span> Le savoir-faire.</h2>
+      </div>
+      <div class="forces" data-stagger=".12">
+        <article class="force" data-reveal>
+          <span class="force-label">01 — <span data-i18n="home.forces.f1.label">Le terrain de jeu</span></span>
+          <h3 data-i18n="home.forces.f1.title">La montagne</h3>
+          <p data-i18n="home.forces.f1.text">Le Championnat de France de la Montagne (FFSA) : des routes fermées de 2 à 8 km, des virages serrés et des dénivelés exigeants. Le juge de paix ultime pour une voiture électrique.</p>
+          <svg class="force-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="m2 20 7-12 4 6 3-4 6 10H2Z"/></svg>
+        </article>
+        <article class="force" data-reveal>
+          <span class="force-label">02 — <span data-i18n="home.forces.f2.label">L'énergie</span></span>
+          <h3 data-i18n="home.forces.f2.title">L'électricité</h3>
+          <p data-i18n="home.forces.f2.text">Le retrofit : donner une seconde vie à une voiture de course en la convertissant à l'électrique, avec un moteur et des batteries de réemploi. Réutiliser avant de recycler.</p>
+          <svg class="force-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+        </article>
+        <article class="force" data-reveal>
+          <span class="force-label">03 — <span data-i18n="home.forces.f3.label">Le savoir-faire</span></span>
+          <h3 data-i18n="home.forces.f3.title">L'ingénierie</h3>
+          <p data-i18n="home.forces.f3.text">Plus de 25 étudiants ingénieurs répartis en pôles techniques conçoivent, simulent, fabriquent et testent chaque système du véhicule.</p>
+          <svg class="force-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= L'ASSOCIATION ======================= -->
+  <section class="section section--night carbon" id="association">
+    <div class="circuit" data-circuit style="inset:0 0 auto auto;width:55%;height:60%"></div>
+    <div class="container grid-2">
+      <div class="photo-stack" data-reveal="left">
+        <figure class="ps-1"><img src="assets/img/photos/equipe-2026.jpg" alt="L'équipe FUJ-E réunie autour de la voiture" loading="lazy"></figure>
+        <figure class="ps-2"><img src="assets/img/photos/atelier-moteur.jpg" alt="Travail en atelier sur la voiture" loading="lazy"></figure>
+        <div class="ps-badge"><strong>+25</strong><span data-i18n="home.assoc.badge">étudiants ingénieurs</span></div>
+      </div>
+      <div>
+        <p class="kicker" data-reveal data-i18n="home.assoc.kicker">Qui sommes-nous</p>
+        <h2 class="h-section" data-reveal data-delay=".1" data-i18n="home.assoc.title">Une équipe d'étudiants <span class="accent">passionnés</span></h2>
+        <p class="lead mt-1" data-reveal data-delay=".2" data-i18n="home.assoc.lead">FUJ-E est une association étudiante de l'ESTACA, sur le campus de Laval. Née à l'été 2024, elle s'est fixé un objectif inédit : devenir les pionniers de la motorisation électrique en Championnat de France de la Montagne.</p>
+        <p class="muted" data-reveal data-delay=".25" data-i18n="home.assoc.text">Notre conviction : le sport automobile peut être un formidable laboratoire pour les mobilités durables. Nous voulons promouvoir le lien entre la compétition et une mobilité plus verte.</p>
+        <div class="btn-row mt-2" data-reveal data-delay=".3">
+          <a class="btn btn-ghost" href="association.html"><span data-i18n="cta.discoverAssoc">Découvrir l'association</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= LE VÉHICULE ========================= -->
+  <section class="section section--grad" id="vehicule">
+    <canvas class="topo-canvas" data-topo data-seed="11" data-levels="10" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="car-show">
+        <div class="car-visual" data-reveal="zoom">
+          <div class="halo"></div><div class="floor"></div>
+          <div class="car-float"><img class="car" src="assets/img/photos/voiture-detouree.png" alt="La Peugeot 207 Spider FUJ-E dans sa livrée bleue" loading="lazy" width="1280" height="1090"></div>
+        </div>
+        <div>
+          <p class="kicker" data-reveal data-i18n="home.car.kicker">Notre véhicule</p>
+          <h2 class="h-section" data-reveal data-delay=".1" data-i18n="home.car.title">Peugeot 207 Spider, <span class="accent">version électrique</span></h2>
+          <p class="lead mt-1" data-reveal data-delay=".2" data-i18n="home.car.lead">Récupérée non roulante, restaurée et convertie : une voiture de course de côte qui renaît en 100 % électrique.</p>
+          <div class="spec-list" data-stagger=".08">
+            <div class="spec" data-reveal><div class="v"><span data-count="220">0</span><small>kW</small></div><div class="l" data-i18n="spec.power">Puissance · 300 ch</div></div>
+            <div class="spec" data-reveal><div class="v"><span data-count="900">0</span><small>kg</small></div><div class="l" data-i18n="spec.weight">Masse</div></div>
+            <div class="spec" data-reveal><div class="v"><span data-count="20">0</span><small>kWh</small></div><div class="l" data-i18n="spec.battery">Batteries de 2nde vie</div></div>
+            <div class="spec" data-reveal><div class="v">FFSA</div><div class="l" data-i18n="spec.chassis">Châssis tubulaire homologué</div></div>
+          </div>
+          <a class="btn btn-volt" href="projet.html" data-reveal><span data-i18n="cta.discover">Découvrir notre projet</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CHAMPIONNAT ======================== -->
+  <section class="section band" id="championnat">
+    <div class="band-bg" data-parallax="0.15"><img src="assets/img/photos/cfm-course.jpg" alt="" loading="lazy"></div>
+    <div class="container">
+      <div class="flex-between" style="margin-bottom:3rem">
+        <div class="section-head mb-0" style="margin-bottom:0">
+          <p class="kicker" data-reveal data-i18n="home.cfm.kicker">Le terrain de jeu</p>
+          <h2 class="h-section" data-reveal data-delay=".1" data-i18n="home.cfm.title">Championnat de France <span class="accent">de la Montagne</span></h2>
+        </div>
+        <p class="muted" style="max-width:40ch" data-reveal data-delay=".2" data-i18n="home.cfm.text">Objectif : notre première participation en avril 2027, face aux meilleurs spécialistes de la course de côte.</p>
+      </div>
+      <div class="stats" data-stagger=".1">
+        <div class="stat" data-reveal><div class="v" data-count="12">0</div><div class="l" data-i18n="home.cfm.s1">manches en 2027</div></div>
+        <div class="stat" data-reveal><div class="v"><span data-count="20000">0</span></div><div class="l" data-i18n="home.cfm.s2">spectateurs par événement</div></div>
+        <div class="stat" data-reveal><div class="v">5–6</div><div class="l" data-i18n="home.cfm.s3">montées chaque week-end</div></div>
+        <div class="stat" data-reveal><div class="v">2–8<small>km</small></div><div class="l" data-i18n="home.cfm.s4">de pure adrénaline</div></div>
+      </div>
+      <p class="credit mt-1" style="text-align:right">Photo : Nicolas Millet Photography</p>
+    </div>
+  </section>
+
+  <!-- ========================= NEWSLETTER ========================= -->
+  <section class="section section--night" id="journal">
+    <div class="container">
+      <div class="flex-between section-head" style="max-width:none">
+        <div>
+          <p class="kicker" data-reveal data-i18n="home.nl.kicker">Le Journal FUJ-E</p>
+          <h2 class="h-section" data-reveal data-delay=".1" data-i18n="home.nl.title">Notre dernière <span class="accent">édition</span></h2>
+        </div>
+        <a class="link-arrow" href="newsletters.html" data-reveal><span data-i18n="cta.allNewsletters">Toutes les newsletters</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div data-nl-latest>
+<a class="card nl-feature glow-card" href="newsletter-4.html" data-reveal>
+  <div class="nl-cover"><img src="assets/img/newsletters/nl4/img2.jpg" alt="" loading="lazy"><span class="nl-num">#4</span></div>
+  <div class="nl-body">
+    <span class="nl-badge"><span data-i18n="ui.latestEdition">Dernière édition</span> · Newsletter #4</span>
+    <time class="kicker" datetime="2026-10-01" data-i18n="nl.4.date">Octobre 2026</time>
+    <h3 data-i18n="nl.4.title">Le moteur tourne !</h3>
+    <p data-i18n="nl.4.summary">Rentr&#233;e d&#233;cisive : neuf nouveaux partenaires, naissance du p&#244;le Simulation, aileron arri&#232;re, et premier fonctionnement du moteur Tesla.</p>
+    <span class="btn btn-volt mt-1" style="align-self:flex-start"><span data-i18n="cta.readLatest">Lire notre dernière édition</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </div>
+</a>
+</div>
+    </div>
+  </section>
+
+  <!-- ========================= PARTENAIRES ========================= -->
+  <section class="section section--night" id="partenaires">
+    <div class="container">
+      <div class="section-head center">
+        <p class="kicker" data-reveal data-i18n="home.partners.kicker">Ils ont rejoint l'aventure</p>
+        <h2 class="h-section" data-reveal data-delay=".1" data-i18n="home.partners.title">Merci à nos <span class="accent">partenaires</span></h2>
+        <p class="lead" data-reveal data-delay=".2" data-i18n="home.partners.lead">Entreprises, experts et artisans : leur soutien financier, matériel ou technique rend ce projet possible.</p>
+      </div>
+    </div>
+    <div class="container"><div class="carousel" data-partners-marquee data-reveal>
+<div class="carousel-track">
+<a class="logo-tile" href="https://www.estaca.fr" target="_blank" rel="noopener" draggable="false" title="ESTACA — Notre &#233;cole d&#39;ing&#233;nieurs, qui accueille et soutient le projet."><img src="assets/img/brand/logo-estaca-blanc.png" alt="ESTACA" loading="lazy"><span class="lt-name">ESTACA</span></a>
+<a class="logo-tile" href="https://www.gpa26.com/fr/" target="_blank" rel="noopener" draggable="false" title="GPA — Recycleur automobile : fournit notre moteur et nos batteries de seconde vie."><img src="assets/img/partners/gpa.png" alt="GPA" loading="lazy"><span class="lt-name">GPA</span></a>
+<a class="logo-tile" href="https://www.brusahypower.com" target="_blank" rel="noopener" draggable="false" title="Brusa HyPower — &#201;lectronique de puissance : chargeur et c&#226;bles."><img src="assets/img/partners/brusa.png" alt="Brusa HyPower" loading="lazy"><span class="lt-name">Brusa HyPower</span></a>
+<a class="logo-tile" href="https://veroelectric.com/" target="_blank" rel="noopener" draggable="false" title="Vero Electric — Sp&#233;cialiste du retrofit : BMS et suivi des batteries en temps r&#233;el."><img src="assets/img/partners/vero-electric.png" alt="Vero Electric" loading="lazy"><span class="lt-name">Vero Electric</span></a>
+<a class="logo-tile" href="https://www.motec.com.au" target="_blank" rel="noopener" draggable="false" title="MoTeC — Calculateur v&#233;hicule (VCU)."><img src="assets/img/partners/motec.svg" alt="MoTeC" loading="lazy"><span class="lt-name">MoTeC</span></a>
+<a class="logo-tile light" href="https://www.bender.de" target="_blank" rel="noopener" draggable="false" title="Bender — S&#233;curit&#233; &#233;lectrique et surveillance d&#39;isolement."><img src="assets/img/partners/bender.png" alt="Bender" loading="lazy"><span class="lt-name">Bender</span></a>
+<a class="logo-tile" href="https://www.ansys.com" target="_blank" rel="noopener" draggable="false" title="Ansys — Logiciels de simulation : CFD et a&#233;rodynamique."><img src="assets/img/partners/ansys.png" alt="Ansys" loading="lazy"><span class="lt-name">Ansys</span></a>
+<a class="logo-tile" href="https://www.protecable.com/en" target="_blank" rel="noopener" draggable="false" title="Protecable — Gaines de protection de c&#226;bles."><img src="assets/img/partners/protecable.png" alt="Protecable" loading="lazy"><span class="lt-name">Protecable</span></a>
+<a class="logo-tile" href="https://www.redox-silicone.com/" target="_blank" rel="noopener" draggable="false" title="Redox — Durites silicone sur mesure."><img src="assets/img/partners/redox.png" alt="Redox" loading="lazy"><span class="lt-name">Redox</span></a>
+<a class="logo-tile" href="https://bpsracing.com" target="_blank" rel="noopener" draggable="false" title="BPS Racing — &#201;quipements de sport automobile : extincteurs et durites."><img src="assets/img/partners/bps-racing.png" alt="BPS Racing" loading="lazy"><span class="lt-name">BPS Racing</span></a>
+<a class="logo-tile" href="https://mgone.fr/" target="_blank" rel="noopener" draggable="false" title="MG One — Fabricant fran&#231;ais bas&#233; &#224; Laval."><img src="assets/img/partners/mg-one.png" alt="MG One" loading="lazy"><span class="lt-name">MG One</span></a>
+<a class="logo-tile" href="https://www.cotrolia.com" target="_blank" rel="noopener" draggable="false" title="Cotrolia — R&#233;paration et reconditionnement de pi&#232;ces &#233;lectroniques automobiles."><img src="assets/img/partners/cotrolia.png" alt="Cotrolia" loading="lazy"><span class="lt-name">Cotrolia</span></a>
+<a class="logo-tile" href="https://www.innov-peinture.com/" target="_blank" rel="noopener" draggable="false" title="INNOV Peinture — Sablage et peinture de notre ch&#226;ssis."><img src="assets/img/partners/innov-peinture.svg" alt="INNOV Peinture" loading="lazy"><span class="lt-name">INNOV Peinture</span></a>
+<a class="logo-tile" href="https://www.hava3d.com/" target="_blank" rel="noopener" draggable="false" title="HAVA3D — Fabrication additive et scan 3D."><img src="assets/img/partners/hava3d.svg" alt="HAVA3D" loading="lazy"><span class="lt-name">HAVA3D</span></a>
+<a class="logo-tile" href="https://www.creality.com" target="_blank" rel="noopener" draggable="false" title="Creality — Don de deux imprimantes 3D."><img src="assets/img/partners/creality.png" alt="Creality" loading="lazy"><span class="lt-name">Creality</span></a>
+<a class="logo-tile light" href="https://www.makershop.fr" target="_blank" rel="noopener" draggable="false" title="Maker Shop 3D — Num&#233;risation 3D de la voiture."><img src="assets/img/partners/makershop-3d.svg" alt="Maker Shop 3D" loading="lazy"><span class="lt-name">Maker Shop 3D</span></a>
+<a class="logo-tile" href="https://www.hexis-graphics.com" target="_blank" rel="noopener" draggable="false" title="Hexis Graphics — Films adh&#233;sifs de notre livr&#233;e."><img src="assets/img/partners/hexis.png" alt="Hexis Graphics" loading="lazy"><span class="lt-name">Hexis Graphics</span></a>
+<a class="logo-tile" href="https://www.loco-deco.com/" target="_blank" rel="noopener" draggable="false" title="Loco Deco — Pose de la livr&#233;e."><img src="assets/img/partners/loco-deco.png" alt="Loco Deco" loading="lazy"><span class="lt-name">Loco Deco</span></a>
+<a class="logo-tile" href="https://www.beninday.com/fr-fr/index.html" target="_blank" rel="noopener" draggable="false" title="Beninday Design — Design de la livr&#233;e."><img src="assets/img/partners/beninday.png" alt="Beninday Design" loading="lazy"><span class="lt-name">Beninday Design</span></a>
+<a class="logo-tile light" href="https://www.signa-pub.fr/" target="_blank" rel="noopener" draggable="false" title="Signa Pub — Logos partenaires sur le v&#233;hicule."><img src="assets/img/partners/signa-pub.svg" alt="Signa Pub" loading="lazy"><span class="lt-name">Signa Pub</span></a>
+<a class="logo-tile" href="https://www.google.com/search?q=2D%20Carrosserie" target="_blank" rel="noopener" draggable="false" title="2D Carrosserie — Peinture de la carrosserie."><img src="assets/img/partners/2d-carrosserie.png" alt="2D Carrosserie" loading="lazy"><span class="lt-name">2D Carrosserie</span></a>
+<a class="logo-tile" href="https://www.blackmamba-europe.com/fr/" target="_blank" rel="noopener" draggable="false" title="Black Mamba — Gants de l&#39;&#233;quipe."><img src="assets/img/partners/black-mamba.png" alt="Black Mamba" loading="lazy"><span class="lt-name">Black Mamba</span></a>
+<a class="logo-tile" href="https://www.we-ef.com" target="_blank" rel="noopener" draggable="false" title="WE-EF — &#201;clairage durable."><img src="assets/img/partners/we-ef.png" alt="WE-EF" loading="lazy"><span class="lt-name">WE-EF</span></a>
+<a class="logo-tile" href="https://www.sonic-equipment.com/fr-fr/a-propos-de-sonic" target="_blank" rel="noopener" draggable="false" title="Sonic"><img src="assets/img/partners/sonic.png" alt="Sonic" loading="lazy"><span class="lt-name">Sonic</span></a>
+<a class="logo-tile" href="https://www.docteurordinateur.com/laval/depannage-informatique-et-assistance-a-domicile-a-laval-docteur-ordinateur-53.html" target="_blank" rel="noopener" draggable="false" title="Docteur Ordinateur Laval — Ordinateurs pour la CAO et la simulation."><img src="assets/img/partners/docteur-ordinateur.png" alt="Docteur Ordinateur Laval" loading="lazy"><span class="lt-name">Docteur Ordinateur Laval</span></a>
+<a class="logo-tile" href="https://magasins.easycash.fr/Mayenne-53/ENT147-Saint-Berthevin-53940" target="_blank" rel="noopener" draggable="false" title="Easycash Laval"><img src="assets/img/partners/easycash.png" alt="Easycash Laval" loading="lazy"><span class="lt-name">Easycash Laval</span></a>
+<a class="logo-tile" href="https://agence.allianz.fr/dijon-21000-521030?utm_medium=organic&utm_source=na_organic_primelis&utm_campaign=2109_ongoing_na_organic_na_fiches-gmb-btn-site-web&utm_term=google_na_na_na_na_2109" target="_blank" rel="noopener" draggable="false" title="Allianz C. Lestrade — Assurance."><img src="assets/img/partners/allianz-lestrade.png" alt="Allianz C. Lestrade" loading="lazy"><span class="lt-name">Allianz C. Lestrade</span></a>
+<a class="logo-tile" href="https://www.tadiello.fr/" target="_blank" rel="noopener" draggable="false" title="Christophe Tadiello SAS — Terrassement."><img src="assets/img/partners/tadiello.jpg" alt="Christophe Tadiello SAS" loading="lazy"><span class="lt-name">Christophe Tadiello SAS</span></a>
+<a class="logo-tile" href="https://www.terrassement-thomas.fr/" target="_blank" rel="noopener" draggable="false" title="Thomas — Terrassement et assainissement."><img src="assets/img/partners/thomas.png" alt="Thomas" loading="lazy"><span class="lt-name">Thomas</span></a>
+</div>
+<div class="carousel-nav"><button type="button" class="c-prev" aria-label="Précédent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" class="c-next" aria-label="Suivant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+</div></div>
+    <div class="container center mt-3">
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn-volt" href="partenaires.html#devenir-partenaire"><span data-i18n="cta.becomePartner">Devenir partenaire</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="partenaires.html" data-i18n="cta.allPartners">Tous nos partenaires</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>

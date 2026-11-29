@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L'association — FUJ-E</title>
+  <meta name="description" content="Histoire, objectifs, valeurs et ambitions de FUJ-E, association étudiante de l'ESTACA.">
+  <meta name="theme-color" content="#222338">
+  <link rel="icon" href="assets/img/brand/logo-rond.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Exo+2:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/i18n-en.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="association" data-title-key="title.association">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero" style="--bg-next: var(--black)">
+    <div class="ph-bg" data-parallax="0.2"><img src="assets/img/photos/equipe-2026-b.jpg" alt=""></div>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html" data-i18n="nav.home">Accueil</a><span aria-hidden="true">/</span><span data-i18n="nav.association">L'association</span></nav>
+      <p class="kicker" data-i18n="assoc.hero.kicker">L'association</p>
+      <h1 data-i18n="assoc.hero.title">Des étudiants, <span class="accent">une idée folle</span></h1>
+      <p class="lead" data-i18n="assoc.hero.lead">Faire gravir les routes du Championnat de France de la Montagne à une voiture de course 100 % électrique, conçue et préparée par des étudiants de l'ESTACA.</p>
+    </div>
+    <div data-ridge></div>
+  </section>
+
+  <!-- HISTOIRE -->
+  <section class="section section--black" id="histoire">
+    <canvas class="topo-canvas" data-topo data-seed="41" data-levels="10" aria-hidden="true"></canvas>
+    <div class="container grid-2">
+      <div>
+        <p class="kicker" data-reveal data-i18n="assoc.story.kicker">Notre histoire</p>
+        <h2 class="h-section" data-reveal data-i18n="assoc.story.title">De l'idée <span class="accent">à la piste</span></h2>
+        <div data-reveal data-delay=".15">
+          <p class="lead mt-1" data-i18n="assoc.story.p1">Tout commence à l'ESTACA, quand Mathieu et Nico se rencontrent. Passés par F1 in Schools puis par le bureau de l'association ITD, ils imaginent un projet de voiture de course de côte décarbonée.</p>
+          <p class="muted" data-i18n="assoc.story.p2">D'abord pensé en hybride, le projet devient 100 % électrique en raison des contraintes d'espace du châssis tubulaire. FUJ-E est créé à l'été 2024 par cinq co-fondateurs ; en décembre 2024, l'équipe fait l'acquisition d'une Peugeot 207 Spider, récupérée non roulante.</p>
+          <p class="muted" data-i18n="assoc.story.p3">Depuis, l'équipe a grandi, s'est structurée en pôles techniques et avance pas à pas vers son objectif : prendre le départ d'une manche du Championnat de France de la Montagne.</p>
+        </div>
+      </div>
+      <div class="photo-stack" data-reveal="right">
+        <figure class="ps-1"><img src="assets/img/photos/ancienne-voiture.jpg" alt="La Peugeot 207 Spider dans son ancienne livrée rouge et blanche" loading="lazy"></figure>
+        <figure class="ps-2"><img src="assets/img/photos/voiture-nuit-face.jpg" alt="La voiture dans sa nouvelle livrée bleue" loading="lazy"></figure>
+        <div class="ps-badge"><strong>2024</strong><span data-i18n="assoc.story.badge">création du projet</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALEURS -->
+  <section class="section section--black" id="valeurs">
+    <div class="container grid-2">
+      <div class="img-frame" data-reveal="zoom" style="aspect-ratio:4/3">
+        <img src="assets/img/newsletters/nl2/img8.jpg" alt="Membres de l'équipe au travail sur la carrosserie" loading="lazy">
+      </div>
+      <div>
+        <p class="kicker" data-reveal data-i18n="assoc.values.kicker">Nos valeurs</p>
+        <h2 class="h-section" data-reveal data-i18n="assoc.values.title">Ce qui nous <span class="accent">anime</span></h2>
+        <ul class="mt-2" style="display:grid;gap:1.4rem" data-stagger=".1">
+          <li data-reveal style="display:flex;gap:1rem"><span class="icon" data-icon="recycle" style="color:var(--volt-2);width:30px;flex-shrink:0"></span><div><strong style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.15rem" data-i18n="assoc.values.v1.t">Réutiliser avant de recycler</strong><p class="muted mb-0" data-i18n="assoc.values.v1.p">Une voiture, un moteur et des batteries qui reprennent vie plutôt que d'être détruits.</p></div></li>
+          <li data-reveal style="display:flex;gap:1rem"><span class="icon" data-icon="mountain" style="color:var(--volt-2);width:30px;flex-shrink:0"></span><div><strong style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.15rem" data-i18n="assoc.values.v2.t">Une mobilité plus verte</strong><p class="muted mb-0" data-i18n="assoc.values.v2.p">Réduire l'impact environnemental et promouvoir de nouvelles mobilités en sport automobile.</p></div></li>
+          <li data-reveal style="display:flex;gap:1rem"><span class="icon" data-icon="users" style="color:var(--volt-2);width:30px;flex-shrink:0"></span><div><strong style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.15rem" data-i18n="assoc.values.v3.t">L'esprit d'équipe</strong><p class="muted mb-0" data-i18n="assoc.values.v3.p">Une équipe d'étudiants passionnés et motivés, où chaque pôle compte.</p></div></li>
+          <li data-reveal style="display:flex;gap:1rem"><span class="icon" data-icon="target" style="color:var(--volt-2);width:30px;flex-shrink:0"></span><div><strong style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.15rem" data-i18n="assoc.values.v4.t">L'exigence</strong><p class="muted mb-0" data-i18n="assoc.values.v4.p">Concevoir, simuler et tester avec rigueur, dans le respect des règlements FIA et FFSA.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTACA -->
+  <section class="section section--grad" id="estaca">
+    <canvas class="topo-canvas" data-topo data-seed="5" data-levels="8" aria-hidden="true"></canvas>
+    <div class="container grid-2">
+      <div>
+        <p class="kicker" data-reveal data-i18n="assoc.estaca.kicker">Notre école</p>
+        <h2 class="h-section" data-reveal data-i18n="assoc.estaca.title">Une association <span class="accent">de l'ESTACA</span></h2>
+        <p class="lead mt-1" data-reveal data-i18n="assoc.estaca.lead">L'ESTACA forme des ingénieurs dans les cinq filières des transports, avec pour devise « Inventons les mobilités d'un monde durable ».</p>
+        <div class="stats frame-volt mt-2" style="grid-template-columns:repeat(3,1fr)" data-stagger=".1">
+          <div class="stat" data-reveal><div class="v">3</div><div class="l" data-i18n="assoc.estaca.s1">campus : Saint-Quentin-en-Yvelines, Bordeaux et Laval</div></div>
+          <div class="stat" data-reveal><div class="v" data-count="2600">0</div><div class="l" data-i18n="assoc.estaca.s2">élèves</div></div>
+          <div class="stat" data-reveal><div class="v">5</div><div class="l" data-i18n="assoc.estaca.s3">filières des transports</div></div>
+        </div>
+        <p class="muted mt-2" data-reveal data-i18n="assoc.estaca.itd">FUJ-E s'inscrit dans la structure ITD (Initiation à la Technique et au Développement), association de l'ESTACA qui conçoit des véhicules innovants (ESTACA On The Salt, SAAR-E, Volta…). Les étudiants de 2e année peuvent aussi rejoindre le projet dans le cadre de leurs PITA (Projets d'Ingénierie Technologiques et Associatifs).</p>
+      </div>
+      <div class="img-frame" data-reveal="right" style="aspect-ratio:16/10">
+        <img src="assets/img/photos/estaca-laval.jpg" alt="Vue aérienne du campus ESTACA de Laval" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- AMBITIONS & RAYONNEMENT -->
+  <section class="section section--night" id="ambitions">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker" data-reveal data-i18n="assoc.amb.kicker">Nos ambitions</p>
+        <h2 class="h-section" data-reveal data-i18n="assoc.amb.title">Devenir <span class="accent">les pionniers</span></h2>
+        <p class="lead" data-reveal data-i18n="assoc.amb.lead">« Devenir les pionniers de la motorisation électrique en Championnat de France de la Montagne », et faire de la course de côte une vitrine de la mobilité durable.</p>
+      </div>
+      <div class="grid-3" data-stagger=".1">
+        <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="flag"></div><h3 data-i18n="assoc.amb.a1.t">Sur la piste</h3><p data-i18n="assoc.amb.a1.p">Premiers tours de roue fin 2026, essais sur circuit début 2027 et première participation au CFM en avril 2027.</p></article>
+        <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="megaphone"></div><h3 data-i18n="assoc.amb.a2.t">Dans les paddocks</h3><p data-i18n="assoc.amb.a2.p">Stands lors de manches du CFM (La Pommeraye, Saint-Gouëno) et présence sur des salons comme Equip'Auto et Mouv'Industries.</p></article>
+        <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="share"></div><h3 data-i18n="assoc.amb.a3.t">Sur les réseaux</h3><p data-i18n="assoc.amb.a3.p">TikTok : 45,2k likes cumulés et jusqu'à 200k vues par post. Instagram : plus de 200k vues depuis début 2026. LinkedIn : plus de 150 abonnés.</p></article>
+      </div>
+      <div class="grid-2 mt-3">
+        <figure class="img-frame" data-reveal="left" style="aspect-ratio:4/3;margin:0"><img src="assets/img/photos/presidente-region.jpg" alt="L'équipe FUJ-E avec la présidente de la région Pays de la Loire" loading="lazy"></figure>
+        <div data-reveal="right">
+          <p class="kicker" data-i18n="assoc.media.kicker">Rayonnement</p>
+          <h3 class="h-section" style="font-size:clamp(1.6rem,3vw,2.4rem)" data-i18n="assoc.media.title">Un projet <span class="accent">qui fait parler</span></h3>
+          <p class="muted mt-1" data-i18n="assoc.media.text">Article dans Ouest-France à la suite de notre présence au week-end de course de Saint-Gouëno, rencontre avec la présidente de la région Pays de la Loire, et un projet bien identifié au sein du championnat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>

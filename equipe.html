@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notre équipe — FUJ-E</title>
+  <meta name="description" content="Les membres et les pôles de FUJ-E : haute tension, basse tension, châssis, carrosserie, thermique, simulation et communication.">
+  <meta name="theme-color" content="#222338">
+  <link rel="icon" href="assets/img/brand/logo-rond.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Exo+2:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/i18n-en.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="equipe" data-title-key="title.team">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero" style="--bg-next: var(--black)">
+    <div class="ph-bg" data-parallax="0.2"><img src="assets/img/photos/equipe-2026.jpg" alt=""></div>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html" data-i18n="nav.home">Accueil</a><span aria-hidden="true">/</span><span data-i18n="nav.team">Notre équipe</span></nav>
+      <p class="kicker" data-i18n="team.hero.kicker">Notre équipe</p>
+      <h1 data-i18n="team.hero.title">+25 étudiants, <span class="accent">1 objectif</span></h1>
+      <p class="lead" data-i18n="team.hero.lead">Des étudiants ingénieurs de l'ESTACA, répartis en pôles techniques et en communication, unis par la même ligne d'arrivée.</p>
+    </div>
+    <div data-ridge></div>
+  </section>
+
+  <section class="section section--black" id="poles">
+    <canvas class="topo-canvas" data-topo data-seed="53" data-levels="10" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker" data-reveal data-i18n="team.poles.kicker">Les pôles</p>
+        <h2 class="h-section" data-reveal data-i18n="team.poles.title">Une organisation <span class="accent">d'écurie</span></h2>
+      </div>
+      <div class="grid-4" data-stagger=".06">
+        <article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="battery"></div><h3 data-i18n="pole.hv">Haute tension</h3></div><p data-i18n="team.poles.hv">Batteries, junction box, faisceau HT et recharge.</p></article>
+        <article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="chip"></div><h3 data-i18n="pole.lv">Basse tension</h3></div><p data-i18n="team.poles.lv">Calculateurs, faisceau, bus CAN et sécurité.</p></article>
+        <article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="chassis"></div><h3 data-i18n="pole.chassis">Châssis</h3></div><p data-i18n="team.poles.ch">Structure, supports, trains roulants.</p></article>
+        <article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="wind"></div><h3 data-i18n="pole.body">Carrosserie</h3></div><p data-i18n="team.poles.bo">Aérodynamique, CFD, restauration et livrée.</p></article>
+        <article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="thermo"></div><h3 data-i18n="pole.thermal">Thermique</h3></div><p data-i18n="team.poles.th">Refroidissement des batteries et du moteur. Créé en septembre 2025.</p></article>
+        <article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="sim"></div><h3 data-i18n="pole.sim">Simulation</h3></div><p data-i18n="team.poles.si">Modélisation complète du véhicule. Créé à la rentrée 2026.</p></article>
+        <article class="card glow-card pole-card" data-reveal><div class="pole-top"><div class="icon" data-icon="megaphone"></div><h3 data-i18n="pole.com">Communication</h3></div><p data-i18n="team.poles.co">Réseaux sociaux, événements, partenariats et newsletters.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--night carbon" id="membres">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker" data-reveal data-i18n="team.members.kicker">Les membres</p>
+        <h2 class="h-section" data-reveal data-i18n="team.members.title">Les visages <span class="accent">de FUJ-E</span></h2>
+        <p class="lead" data-reveal data-i18n="team.members.lead">Survolez une carte pour en savoir plus.</p>
+      </div>
+      <div class="team-filter" data-team-filters role="group" aria-label="Filtrer par pôle">
+<button class="chip" aria-pressed="true" data-p="all" data-i18n="ui.allTeam">Toute l'équipe</button><button class="chip" aria-pressed="false" data-p="direction" data-i18n="pole.dir">Direction</button><button class="chip" aria-pressed="false" data-p="haute-tension" data-i18n="pole.hv">Haute tension</button><button class="chip" aria-pressed="false" data-p="chassis" data-i18n="pole.chassis">Ch&#226;ssis</button><button class="chip" aria-pressed="false" data-p="carrosserie" data-i18n="pole.body">Carrosserie</button><button class="chip" aria-pressed="false" data-p="thermique" data-i18n="pole.thermal">Thermique</button><button class="chip" aria-pressed="false" data-p="simulation" data-i18n="pole.sim">Simulation</button><button class="chip" aria-pressed="false" data-p="communication" data-i18n="pole.comPart">Communication &amp; partenariats</button>
+</div>
+      <div class="team-grid" data-team>
+<div class="member" data-tilt data-reveal data-pole="direction">
+  <article class="card glow-card" tabindex="0">
+    <div class="m-photo"><div class="initials" aria-hidden="true">NG</div></div>
+    
+    <div class="m-body">
+      <span class="m-pole" data-i18n="pole.dir">Direction</span>
+      <h3>Nico Gellez</h3>
+      <div class="m-role" data-i18n="team.m1.role">Responsable du projet FUJ-E</div>
+      <div class="m-extra" data-i18n="team.m1.bio">Co-fondateur du projet. &#201;galement responsable du p&#244;le Basse tension.</div>
+    </div>
+    <span class="m-line"></span>
+  </article>
+</div>
+<div class="member" data-tilt data-reveal data-pole="communication">
+  <article class="card glow-card" tabindex="0">
+    <div class="m-photo"><div class="initials" aria-hidden="true">HM</div></div>
+    
+    <div class="m-body">
+      <span class="m-pole" data-i18n="pole.comPart">Communication &amp; partenariats</span>
+      <h3>Hugo Manchec-Bellour</h3>
+      <div class="m-role" data-i18n="team.m2.role">Responsable partenariats</div>
+      
+    </div>
+    <span class="m-line"></span>
+  </article>
+</div>
+<div class="member" data-tilt data-reveal data-pole="carrosserie">
+  <article class="card glow-card" tabindex="0">
+    <div class="m-photo"><div class="initials" aria-hidden="true">M</div></div>
+    
+    <div class="m-body">
+      <span class="m-pole" data-i18n="pole.body">Carrosserie</span>
+      <h3>Mathieu</h3>
+      <div class="m-role" data-i18n="team.m3.role">Responsable du p&#244;le Carrosserie</div>
+      <div class="m-extra" data-i18n="team.m3.bio">Co-fondateur du projet, sp&#233;cialiste des simulations CFD sous Ansys.</div>
+    </div>
+    <span class="m-line"></span>
+  </article>
+</div>
+<div class="member" data-tilt data-reveal data-pole="thermique">
+  <article class="card glow-card" tabindex="0">
+    <div class="m-photo"><div class="initials" aria-hidden="true">LP</div></div>
+    
+    <div class="m-body">
+      <span class="m-pole" data-i18n="pole.thermal">Thermique</span>
+      <h3>L&#233;o-Paul</h3>
+      <div class="m-role" data-i18n="team.m4.role">Responsable du p&#244;le Thermique</div>
+      <div class="m-extra" data-i18n="team.m4.bio">Lance le p&#244;le Thermique en septembre 2025 : plaques froides, circuits de refroidissement.</div>
+    </div>
+    <span class="m-line"></span>
+  </article>
+</div>
+<div class="member" data-tilt data-reveal data-pole="chassis">
+  <article class="card glow-card" tabindex="0">
+    <div class="m-photo"><div class="initials" aria-hidden="true">F</div></div>
+    
+    <div class="m-body">
+      <span class="m-pole" data-i18n="pole.chassis">Ch&#226;ssis</span>
+      <h3>Fany</h3>
+      <div class="m-role" data-i18n="team.m5.role">Membre du p&#244;le Ch&#226;ssis (3e ann&#233;e, fili&#232;re automobile)</div>
+      <div class="m-extra" data-i18n="team.m5.bio">CAO sous CATIA, trains roulants, supports de composants.</div>
+    </div>
+    <span class="m-line"></span>
+  </article>
+</div>
+<div class="member" data-tilt data-reveal data-pole="haute-tension">
+  <article class="card glow-card" tabindex="0">
+    <div class="m-photo"><div class="initials" aria-hidden="true">PN</div></div>
+    <span class="placeholder-tag" data-i18n="ui.toComplete">À compléter</span>
+    <div class="m-body">
+      <span class="m-pole" data-i18n="pole.hv">Haute tension</span>
+      <h3>Pr&#233;nom Nom</h3>
+      <div class="m-role" data-i18n="team.m6.role">R&#244;le &#224; compl&#233;ter</div>
+      
+    </div>
+    <span class="m-line"></span>
+  </article>
+</div>
+<div class="member" data-tilt data-reveal data-pole="simulation">
+  <article class="card glow-card" tabindex="0">
+    <div class="m-photo"><div class="initials" aria-hidden="true">PN</div></div>
+    <span class="placeholder-tag" data-i18n="ui.toComplete">À compléter</span>
+    <div class="m-body">
+      <span class="m-pole" data-i18n="pole.sim">Simulation</span>
+      <h3>Pr&#233;nom Nom</h3>
+      <div class="m-role" data-i18n="team.m7.role">R&#244;le &#224; compl&#233;ter</div>
+      
+    </div>
+    <span class="m-line"></span>
+  </article>
+</div>
+</div>
+    </div>
+  </section>
+
+  <section class="section section--black">
+    <div class="container grid-2">
+      <figure class="img-frame" data-reveal="left" style="aspect-ratio:4/3;margin:0"><img src="assets/img/photos/equipe-voiture.jpg" alt="Membres de l'équipe autour de la voiture" loading="lazy"></figure>
+      <div class="quote-card card" data-reveal="right">
+        <blockquote data-i18n="team.quote">C'est singulier, et je trouve que cela a beaucoup de sens pour de futurs ingénieurs comme nous d'essayer des choses qui n'ont encore jamais été faites.</blockquote>
+        <cite data-i18n="team.quote.cite">Fany · pôle Châssis</cite>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>

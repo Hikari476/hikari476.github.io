@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — FUJ-E</title>
+  <meta name="description" content="Contactez FUJ-E : rejoindre l'équipe, devenir partenaire, presse ou simple question.">
+  <meta name="theme-color" content="#222338">
+  <link rel="icon" href="assets/img/brand/logo-rond.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Exo+2:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/i18n-en.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="contact" data-title-key="title.contact">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero" style="--bg-next: var(--night)">
+    <div class="ph-bg" data-parallax="0.2"><img src="assets/img/photos/voiture-nuit-station.jpg" alt=""></div>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html" data-i18n="nav.home">Accueil</a><span aria-hidden="true">/</span><span data-i18n="nav.contact">Contact</span></nav>
+      <p class="kicker" data-i18n="contact.hero.kicker">Contact</p>
+      <h1 data-i18n="contact.hero.title">Branchez-vous <span class="accent">sur FUJ-E</span></h1>
+      <p class="lead" data-i18n="contact.hero.lead">Une question, une envie de nous rejoindre, un projet de partenariat ? Écrivez-nous, nous vous répondrons rapidement.</p>
+    </div>
+    <div data-ridge></div>
+  </section>
+
+  <section class="section section--night carbon">
+    <div class="circuit" data-circuit style="inset:auto auto 0 0;width:50%;height:50%"></div>
+    <div class="container contact-wrap">
+      <form class="card form" id="contact-form" novalidate data-reveal="left">
+        <p class="muted mb-0" data-i18n="form.intro">Ce formulaire ouvre votre messagerie avec votre message prêt à être envoyé à fuje@estaca.eu.</p>
+        <div class="row">
+          <div class="field"><label for="f-name" data-i18n="form.name">Nom et prénom *</label><input id="f-name" name="name" autocomplete="name" required><span class="err" data-err="name" aria-live="polite"></span></div>
+          <div class="field"><label for="f-org" data-i18n="form.org">Entreprise / école</label><input id="f-org" name="org" autocomplete="organization"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="f-subject" data-i18n="form.subject">Sujet</label>
+            <select id="f-subject" name="subject">
+              <option value="question" data-i18n="form.s.question">Question générale</option>
+              <option value="rejoindre" data-i18n="form.s.join">Rejoindre l'équipe</option>
+              <option value="partenariat" data-i18n="form.s.partner">Devenir partenaire</option>
+              <option value="presse" data-i18n="form.s.press">Presse & médias</option>
+              <option value="autre" data-i18n="form.s.other">Autre</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="f-message" data-i18n="form.message">Message *</label><textarea id="f-message" name="message" required></textarea><span class="err" data-err="message" aria-live="polite"></span></div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+        <button class="btn btn-volt" type="submit" style="justify-self:start"><span data-i18n="form.send">Envoyer le message</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+
+      <aside style="display:grid;gap:1.4rem" data-reveal="right">
+        <div class="card contact-card">
+          <div class="contact-line"><span class="icon" data-icon="mail"></span><div><small data-i18n="contact.email">E-mail</small><a data-site-email href="mailto:fuje@estaca.eu">fuje@estaca.eu</a></div></div>
+          <div class="contact-line"><span class="icon" data-icon="pin"></span><div><small data-i18n="contact.address">Adresse</small><span data-site-address>Parc universitaire Laval-Changé, Rue Georges Charpak, 53000 Laval</span></div></div>
+          <div><small class="kicker" style="margin-bottom:.8rem" data-i18n="contact.follow">Suivez-nous</small><div class="socials" data-socials></div></div>
+        </div>
+        <div class="card feature-card" style="background:linear-gradient(140deg,rgba(64,122,232,.28),rgba(64,122,232,.06))">
+          <div class="icon" data-icon="users"></div>
+          <h3 data-i18n="contact.join.title">Rejoindre l'équipe</h3>
+          <p data-i18n="contact.join.text">Étudiant·e de l'ESTACA ? Haute tension, basse tension, châssis, carrosserie, thermique, simulation ou communication : il y a un pôle pour vous.</p>
+          <a class="btn btn-light btn-sm mt-1" href="contact.html?sujet=rejoindre" data-join-btn><span data-i18n="cta.apply">Candidater</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="cta-bg" data-parallax="0.12"><img src="assets/img/photos/montagne-fuji.jpg" alt="" loading="lazy"></div>
+    <div class="container">
+      <h2 class="h-display" data-reveal data-i18n="contact.cta.title">Le sommet se gravit <span class="accent">ensemble</span></h2>
+      <p class="lead" data-reveal data-i18n="contact.cta.lead">La montagne est notre terrain de jeu, l'électricité notre énergie, l'ingénierie notre savoir-faire. Il ne manque plus que vous.</p>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script>
+  // Le bouton « Candidater » de la page contact présélectionne le sujet sans recharger
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-join-btn]");
+    if (!b) return;
+    e.preventDefault();
+    var s = document.getElementById("f-subject"); s.value = "rejoindre";
+    document.getElementById("f-message").focus();
+  });
+</script>
+</body>
+</html>

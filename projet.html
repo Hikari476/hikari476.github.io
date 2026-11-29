@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notre projet — FUJ-E</title>
+  <meta name="description" content="Le retrofit électrique d'une Peugeot 207 Spider de course de côte : concept, enjeux techniques, étapes, innovations et objectifs.">
+  <meta name="theme-color" content="#222338">
+  <link rel="icon" href="assets/img/brand/logo-rond.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Exo+2:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/i18n-en.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="projet" data-title-key="title.project">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero" style="--bg-next: var(--black)">
+    <div class="ph-bg" data-parallax="0.2"><img src="assets/img/photos/voiture-nuit-34.jpg" alt=""></div>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html" data-i18n="nav.home">Accueil</a><span aria-hidden="true">/</span><span data-i18n="nav.project">Notre projet</span></nav>
+      <p class="kicker" data-i18n="proj.hero.kicker">Notre projet</p>
+      <h1 data-i18n="proj.hero.title">Une seconde vie, <span class="accent">100 % électrique</span></h1>
+      <p class="lead" data-i18n="proj.hero.lead">Convertir une voiture de course de côte thermique en prototype électrique, à partir de composants de réemploi, pour affronter le Championnat de France de la Montagne.</p>
+    </div>
+    <div data-ridge></div>
+  </section>
+
+  <!-- CONCEPT : LE RETROFIT -->
+  <section class="section section--black" id="concept">
+    <canvas class="topo-canvas" data-topo data-seed="17" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="grid-2" style="align-items:start">
+        <div>
+          <p class="kicker" data-reveal data-i18n="proj.concept.kicker">Le concept</p>
+          <h2 class="h-section" data-reveal data-i18n="proj.concept.title">Le <span class="accent">retrofit</span></h2>
+          <p class="lead mt-1" data-reveal data-i18n="proj.concept.lead">Le retrofit consiste à remplacer la motorisation thermique d'un véhicule existant par une motorisation électrique. Plutôt que de construire une voiture neuve, nous redonnons vie à une Peugeot 207 Spider de course de côte.</p>
+          <p class="muted" data-reveal data-i18n="proj.concept.text">Moteur issu d'une Tesla Model 3, modules batteries de Volkswagen Passat GTE et Tiguan : les principaux composants proviennent du réemploi, grâce à notre partenaire GPA, recycleur automobile.</p>
+        </div>
+        <div class="grid-2" style="gap:1rem" data-stagger=".1">
+          <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="recycle"></div><h3 style="font-size:1.15rem" data-i18n="proj.concept.c1">Réutiliser avant de recycler</h3></article>
+          <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="mountain"></div><h3 style="font-size:1.15rem" data-i18n="proj.concept.c2">Réduire l'impact environnemental</h3></article>
+          <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="flag"></div><h3 style="font-size:1.15rem" data-i18n="proj.concept.c3">Promouvoir de nouvelles mobilités en sport auto</h3></article>
+          <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="bolt"></div><h3 style="font-size:1.15rem" data-i18n="proj.concept.c4">Meilleur rendement énergétique</h3></article>
+        </div>
+      </div>
+
+      <div class="mt-3" data-reveal>
+        <div class="compare" aria-label="Comparaison avant / après">
+          <img src="assets/img/photos/ancienne-voiture.jpg" alt="Ancienne version, livrée rouge et blanche" loading="lazy">
+          <img class="after" src="assets/img/photos/voiture-atelier-bleue.jpg" alt="Nouvelle version, livrée bleue" loading="lazy">
+          <span class="tag l" data-i18n="proj.compare.before">Avant · thermique</span>
+          <span class="tag r" data-i18n="proj.compare.after">Après · électrique</span>
+          <div class="handle" aria-hidden="true"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Glisser pour comparer" data-i18n-attr="aria-label:proj.compare.aria">
+        </div>
+        <p class="credit mt-1" data-i18n="proj.compare.caption">Glissez pour comparer : l'ancienne livrée rouge et blanche, et la nouvelle version bleue.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN TECHNIQUE -->
+  <section class="section section--night carbon" id="vehicule">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker" data-reveal data-i18n="proj.bp.kicker">Fiche technique interactive</p>
+        <h2 class="h-section" data-reveal data-i18n="proj.bp.title">Sous la <span class="accent">carrosserie</span></h2>
+        <p class="lead" data-reveal data-i18n="proj.bp.lead">Cliquez sur les points pour explorer les systèmes du véhicule.</p>
+      </div>
+      <div class="blueprint" data-blueprint data-reveal="zoom">
+        <div class="bp-stage">
+          <div class="scanline" aria-hidden="true"></div>
+          <div class="bp-car" style="position:relative;width:min(100%,360px)">
+            <img src="assets/img/photos/voiture-vue-dessus.png" alt="Vue de dessus schématique de la voiture" style="width:100%">
+          </div>
+        </div>
+        <div class="bp-panel">
+          <div class="bp-content-host" aria-live="polite"></div>
+          <div class="bp-tabs" role="tablist"></div>
+        </div>
+      </div>
+
+      <div class="stats mt-3" data-stagger=".08">
+        <div class="stat" data-reveal><div class="v"><span data-count="220">0</span><small>kW</small></div><div class="l" data-i18n="spec.power">Puissance · 300 ch</div></div>
+        <div class="stat" data-reveal><div class="v"><span data-count="900">0</span><small>kg</small></div><div class="l" data-i18n="spec.weight">Masse</div></div>
+        <div class="stat" data-reveal><div class="v"><span data-count="20">0</span><small>kWh</small></div><div class="l" data-i18n="spec.battery">Batteries de 2nde vie</div></div>
+        <div class="stat" data-reveal><div class="v">≈<span data-count="8">0</span><small>kWh</small></div><div class="l" data-i18n="spec.consumption">par montée + descente (simulation)</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENJEUX / PÔLES -->
+  <section class="section section--black" id="enjeux">
+    <div class="circuit" data-circuit style="inset:0 auto auto 0;width:60%;height:50%"></div>
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker" data-reveal data-i18n="proj.chal.kicker">Les enjeux techniques</p>
+        <h2 class="h-section" data-reveal data-i18n="proj.chal.title">Six pôles, <span class="accent">un seul véhicule</span></h2>
+        <p class="lead" data-reveal data-i18n="proj.chal.lead">Chaque système est conçu par un pôle technique, en lien étroit avec les autres.</p>
+      </div>
+      <div class="grid-3" data-stagger=".08">
+        <article class="card glow-card pole-card" data-reveal>
+          <div class="pole-top"><div class="icon" data-icon="battery"></div><h3 data-i18n="pole.hv">Haute tension</h3></div>
+          <p data-i18n="proj.chal.hv.p">Stocker et distribuer l'énergie en toute sécurité.</p>
+          <ul><li data-i18n="proj.chal.hv.l1">Packs batteries et caissons étanches</li><li data-i18n="proj.chal.hv.l2">Junction box et faisceau HT</li><li data-i18n="proj.chal.hv.l3">BMS et recharge</li></ul>
+        </article>
+        <article class="card glow-card pole-card" data-reveal>
+          <div class="pole-top"><div class="icon" data-icon="chip"></div><h3 data-i18n="pole.lv">Basse tension</h3></div>
+          <p data-i18n="proj.chal.lv.p">Le système nerveux de la voiture.</p>
+          <ul><li data-i18n="proj.chal.lv.l1">Calculateur MoTeC et bus CAN</li><li data-i18n="proj.chal.lv.l2">Contrôle moteur (T-2C)</li><li data-i18n="proj.chal.lv.l3">Sécurité et conformité FIA</li></ul>
+        </article>
+        <article class="card glow-card pole-card" data-reveal>
+          <div class="pole-top"><div class="icon" data-icon="chassis"></div><h3 data-i18n="pole.chassis">Châssis</h3></div>
+          <p data-i18n="proj.chal.ch.p">Intégrer de nouveaux composants dans une structure existante.</p>
+          <ul><li data-i18n="proj.chal.ch.l1">Supports moteur et batteries</li><li data-i18n="proj.chal.ch.l2">Résistance au couple</li><li data-i18n="proj.chal.ch.l3">Modèle 3D issu du scan</li></ul>
+        </article>
+        <article class="card glow-card pole-card" data-reveal>
+          <div class="pole-top"><div class="icon" data-icon="wind"></div><h3 data-i18n="pole.body">Carrosserie</h3></div>
+          <p data-i18n="proj.chal.bo.p">Restaurer, alléger et générer de l'appui.</p>
+          <ul><li data-i18n="proj.chal.bo.l1">Simulations CFD sous Ansys</li><li data-i18n="proj.chal.bo.l2">Aileron arrière, lame avant</li><li data-i18n="proj.chal.bo.l3">Livrée et finitions</li></ul>
+        </article>
+        <article class="card glow-card pole-card" data-reveal>
+          <div class="pole-top"><div class="icon" data-icon="thermo"></div><h3 data-i18n="pole.thermal">Thermique</h3></div>
+          <p data-i18n="proj.chal.th.p">Garder batteries et moteur à la bonne température.</p>
+          <ul><li data-i18n="proj.chal.th.l1">Plaques froides</li><li data-i18n="proj.chal.th.l2">Pompes, compresseur, échangeurs</li><li data-i18n="proj.chal.th.l3">Protection incendie</li></ul>
+        </article>
+        <article class="card glow-card pole-card" data-reveal>
+          <div class="pole-top"><div class="icon" data-icon="sim"></div><h3 data-i18n="pole.sim">Simulation</h3></div>
+          <p data-i18n="proj.chal.si.p">Tester numériquement avant de tester en réel.</p>
+          <ul><li data-i18n="proj.chal.si.l1">Modélisation complète du véhicule</li><li data-i18n="proj.chal.si.l2">Consommation sur les tracés du CFM</li><li data-i18n="proj.chal.si.l3">Aide aux choix techniques</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INNOVATIONS -->
+  <section class="section section--black" id="innovations">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker" data-reveal data-i18n="proj.inno.kicker">Les innovations recherchées</p>
+        <h2 class="h-section" data-reveal data-i18n="proj.inno.title">Ce qui n'a <span class="accent">jamais été fait</span></h2>
+      </div>
+      <div class="grid-2" style="align-items:stretch">
+        <div class="grid-2" style="gap:1rem" data-stagger=".08">
+          <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="battery"></div><h3 style="font-size:1.15rem" data-i18n="proj.inno.i1.t">Batteries de seconde vie</h3><p data-i18n="proj.inno.i1.p">Des modules issus de véhicules de série, réemployés en compétition.</p></article>
+          <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="thermo"></div><h3 style="font-size:1.15rem" data-i18n="proj.inno.i2.t">Refroidissement sur mesure</h3><p data-i18n="proj.inno.i2.p">Des plaques froides conçues par l'équipe pour les packs batteries.</p></article>
+          <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="sim"></div><h3 style="font-size:1.15rem" data-i18n="proj.inno.i3.t">Scan 3D & jumeau numérique</h3><p data-i18n="proj.inno.i3.p">Carrosserie et châssis numérisés en haute précision.</p></article>
+          <article class="card glow-card feature-card" data-reveal><div class="icon" data-icon="wind"></div><h3 style="font-size:1.15rem" data-i18n="proj.inno.i4.t">Aéro optimisée en CFD</h3><p data-i18n="proj.inno.i4.p">≈ 520 N d'appui simulé à 100 km/h avec l'aileron arrière.</p></article>
+        </div>
+        <figure class="img-frame" data-reveal="right" style="margin:0;min-height:380px"><img src="assets/img/photos/banc-moteur.jpg" alt="Le moteur Tesla sur le banc d'essai de l'équipe" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBJECTIFS & BUDGET -->
+  <section class="section section--night carbon" id="objectifs">
+    <div class="container grid-2" style="align-items:start">
+      <div>
+        <p class="kicker" data-reveal data-i18n="proj.obj.kicker">Nos objectifs</p>
+        <h2 class="h-section" data-reveal data-i18n="proj.obj.title">À court <span class="accent">et à long terme</span></h2>
+        <div class="mt-2" style="display:grid;gap:1rem" data-stagger=".1">
+          <article class="card feature-card" data-reveal><span class="tl-date" data-i18n="proj.obj.short">Court terme · 2026 – 2027</span><p class="mt-1" data-i18n="proj.obj.short.p">Faire rouler la voiture, la mettre au point sur circuit et prendre le départ de notre première manche du Championnat de France de la Montagne en avril 2027.</p></article>
+          <article class="card feature-card" data-reveal><span class="tl-date" data-i18n="proj.obj.long">Long terme</span><p class="mt-1" data-i18n="proj.obj.long.p">Devenir les pionniers de la motorisation électrique en CFM, faire progresser la voiture saison après saison et démontrer que sport automobile et mobilité verte peuvent avancer ensemble.</p></article>
+        </div>
+      </div>
+      <div class="card feature-card" data-reveal="right">
+        <p class="kicker" data-i18n="proj.budget.kicker">Budget prévisionnel</p>
+        <h3 style="font-size:1.6rem" data-i18n="proj.budget.title">Réalisation totale du véhicule</h3>
+        <div class="v" style="font-family:var(--font-display);font-style:italic;font-weight:900;font-size:3rem;color:var(--volt-2);line-height:1.1;margin:.4rem 0 1rem"><span data-count="70700">0</span> €</div>
+        <div class="budget-row"><span data-i18n="proj.budget.b1">Châssis, supports et transmission</span><span class="bar"><span style="--w:100%"></span></span><span class="amt">18 000 €</span></div>
+        <div class="budget-row"><span data-i18n="proj.budget.b3">Pack batterie haute tension</span><span class="bar"><span style="--w:79%"></span></span><span class="amt">14 200 €</span></div>
+        <div class="budget-row"><span data-i18n="proj.budget.b5">Systèmes de contrôle</span><span class="bar"><span style="--w:69%"></span></span><span class="amt">12 500 €</span></div>
+        <div class="budget-row"><span data-i18n="proj.budget.b6">Amélioration de la carrosserie</span><span class="bar"><span style="--w:56%"></span></span><span class="amt">10 000 €</span></div>
+        <div class="budget-row"><span data-i18n="proj.budget.b7">Autres</span><span class="bar"><span style="--w:44%"></span></span><span class="amt">8 000 €</span></div>
+        <div class="budget-row"><span data-i18n="proj.budget.b2">Moteur électrique</span><span class="bar"><span style="--w:28%"></span></span><span class="amt">5 000 €</span></div>
+        <div class="budget-row"><span data-i18n="proj.budget.b4">Chargeur rapide mobile</span><span class="bar"><span style="--w:17%"></span></span><span class="amt">3 000 €</span></div>
+        <a class="btn btn-volt mt-2" href="partenaires.html#devenir-partenaire"><span data-i18n="cta.supportProject">Soutenir le projet</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>
