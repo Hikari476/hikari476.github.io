@@ -203,8 +203,6 @@
     <div class="ft-contact">
       <h3 data-i18n="footer.contact">Contact</h3>
       <a class="mail" href="mailto:${esc(email)}">${esc(email)}</a>
-      <p data-i18n="footer.joinText">Étudiant·e de l'ESTACA ? L'aventure recrute chaque année dans tous les pôles.</p>
-      <a class="btn btn-volt btn-sm" href="contact.html?sujet=rejoindre"><span data-i18n="cta.joinTeam">Rejoindre l'équipe</span>${ICONS.arrow}</a>
     </div>
   </div>
   <div class="container ft-bottom">
