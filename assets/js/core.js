@@ -190,7 +190,7 @@
       </ul>
     </div>
     <div>
-      <h3 data-i18n="footer.journal">Supplémentaires</h3>
+      <h3 data-i18n="footer.journal">Encore plus</h3>
       <ul class="ft-links">
         <li><a href="newsletters.html" data-i18n="footer.allNewsletters">Toutes les newsletters</a></li>
         <li><a href="partenaires.html#devenir-partenaire" data-i18n="cta.becomePartner">Devenir partenaire</a></li>
