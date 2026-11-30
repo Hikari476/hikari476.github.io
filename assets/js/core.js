@@ -190,11 +190,9 @@
       </ul>
     </div>
     <div>
-      <h3 data-i18n="footer.journal">Le Journal</h3>
+      <h3 data-i18n="footer.journal">Supplémentaires</h3>
       <ul class="ft-links">
         <li><a href="newsletters.html" data-i18n="footer.allNewsletters">Toutes les newsletters</a></li>
-        <li><a href="newsletters.html#archives" data-i18n="footer.archives">Archives</a></li>
-        <li><a href="contact.html" data-i18n="footer.contactForm">Formulaire de contact</a></li>
         <li><a href="partenaires.html#devenir-partenaire" data-i18n="cta.becomePartner">Devenir partenaire</a></li>
       </ul>
       <h3 class="mt-2" data-i18n="footer.follow">Nous suivre</h3>
