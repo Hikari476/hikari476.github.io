@@ -56,7 +56,7 @@ function initPages() {
   const form = $("#contact-form");
   if (form) {
     const subject = params.get("sujet");
-    if (subject && form.subject) form.subject.value = subject;
+    if (subject && [...form.subject.options].some((o) => o.value === subject)) form.subject.value = subject;
     const status = $(".form-status", form);
     const setErr = (name, msg) => { const e = form.querySelector(`[data-err="${name}"]`); if (e) e.textContent = msg || ""; };
     form.addEventListener("submit", (e) => {

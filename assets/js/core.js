@@ -104,7 +104,7 @@
      --------------------------------------------------------------------- */
   const NAV = [
     { id: "home", href: "index.html", fr: "Accueil", key: "nav.home" },
-    { id: "association", href: "association.html", fr: "L'association", key: "nav.association" },
+    { id: "association", href: "association.html", fr: "Qui sommes-nous", key: "nav.association" },
     { id: "projet", href: "projet.html", fr: "Notre projet", key: "nav.project" },
     { id: "equipe", href: "equipe.html", fr: "Notre équipe", key: "nav.team" },
     { id: "newsletters", href: "newsletters.html", fr: "Newsletters", key: "nav.newsletters" },
@@ -180,7 +180,7 @@
     <div class="ft-brand">
       <a href="index.html" aria-label="FUJ-E — Accueil"><img class="logo" src="assets/img/brand/logo-fuje-blanc.png" alt="FUJ-E" width="184" height="46"></a>
       <p data-i18n="footer.tagline">L'équipe étudiante qui fait entrer l'électrique dans le Championnat de France de la Montagne. 100 % électrique, 100 % étudiant.</p>
-      <div class="estaca"><img src="assets/img/brand/logo-estaca-blanc.png" alt="ESTACA" width="90" height="30"><span data-i18n="footer.estaca">Association de l'ESTACA – Campus de Laval</span></div>
+      <div class="estaca"><img src="assets/img/brand/logo-estaca-blanc.png" alt="ESTACA" width="90" height="30"><span data-i18n="footer.estaca">Un projet de l'association ITD – ESTACA, campus de Laval</span></div>
     </div>
     <div>
       <h3 data-i18n="footer.nav">Navigation</h3>
