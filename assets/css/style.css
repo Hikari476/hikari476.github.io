@@ -233,7 +233,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   background: linear-gradient(90deg, var(--volt), var(--volt-2)); box-shadow: 0 0 10px var(--volt);
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1240px) {
   .burger { display: block; }
   .main-nav {
     position: fixed; inset: 0; z-index: -1; padding: calc(var(--header-h) + 2rem) 1.6rem 2rem;
@@ -259,7 +259,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   body.nav-open { overflow: hidden; }
 }
 /* Menu mobile en paysage : deux colonnes compactes pour tenir en hauteur */
-@media (max-width: 1180px) and (max-height: 520px) {
+@media (max-width: 1240px) and (max-height: 520px) {
   .main-nav { gap: 1rem; padding-top: calc(var(--header-h) + 1rem); padding-bottom: 1rem; }
   .main-nav ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.5rem; }
   .main-nav li a { font-size: 1.5rem; }

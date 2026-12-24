@@ -592,7 +592,7 @@ window.FUJE_EN = {
   "legal.seat": "Registered office",
   "legal.mail": "Email address",
   "legal.dir": "Publication director",
-  "legal.dirv": "Nico GELLEZ, FUJ-E project manager",
+  "legal.dirv": "Gurvan CAUDAN, president of the ITD association",
   "legal.h2": "Hosting",
   "legal.host": "Hosting provider",
   "legal.hostaddr": "Provider address",

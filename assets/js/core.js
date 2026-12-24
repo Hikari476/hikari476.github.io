@@ -107,6 +107,7 @@
     { id: "association", href: "association.html", fr: "Qui sommes-nous", key: "nav.association" },
     { id: "projet", href: "projet.html", fr: "Notre projet", key: "nav.project" },
     { id: "equipe", href: "equipe.html", fr: "Notre équipe", key: "nav.team" },
+    { id: "partenaires", href: "partenaires.html", fr: "Partenaires", key: "nav.partners" },
     { id: "newsletters", href: "newsletters.html", fr: "Newsletters", key: "nav.newsletters" },
   ];
 
@@ -160,7 +161,7 @@
     });
     $$("a", nav).forEach((a) => a.addEventListener("click", closeNav));
     document.addEventListener("keydown", (e) => e.key === "Escape" && closeNav());
-    window.addEventListener("resize", () => window.innerWidth > 1180 && closeNav());
+    window.addEventListener("resize", () => window.innerWidth > 1240 && closeNav());
 
     $$(".lang-switch button", header).forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
@@ -274,7 +275,8 @@
         (entries) => entries.forEach((en) => {
           if (en.isIntersecting) { en.target.classList.add("is-in"); revealObserver.unobserve(en.target); }
         }),
-        { threshold: 0.12, rootMargin: "0px 0px -6% 0px" }
+        // Seuil à 0 : un pourcentage ne serait jamais atteint par un bloc plus haut que l'écran (mobile)
+        { threshold: 0, rootMargin: "0px 0px -10% 0px" }
       );
     }
     $$("[data-reveal]:not(.is-in)", root).forEach((el) => {
